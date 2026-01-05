@@ -14,6 +14,7 @@
 
 html {
 	font-size: 62.5%;
+	scroll-behavior: smooth;
 }
 body {
 	width: 100%;
@@ -340,7 +341,7 @@ body {
 	width: 48rem;
 	background: rgba(50, 231, 255, 0.8);
 	padding: 5rem;
-	box-shadow: 0.3rem 0.3rem 0.4rem #ccc,  -2rem 2rem 3rem #aaa;
+	box-shadow: 0.3rem 0.3rem 0.4rem #ccc, -2rem 2rem 3rem #aaa;
 	opacity: 0.6;
 	border-radius: 0.5rem;
 	transform: rotateY(20deg);
@@ -398,4 +399,171 @@ body {
 	font-size: 2rem;
 	letter-spacing: 0.2rem;
 	margin-top: 5rem;
+}
+.scroll-btn {
+	position: fix;
+	background: rgba(50, 231, 255, 0.8);
+	color: #fff;
+	border-radius: 50%;
+	justify-content: center;
+	display: flex;
+	width: 5rem;
+	height: 5rem;
+	align-items: center;
+	bottom: 5rem;
+	right: 5rem;
+	font-size: 1.6rem;
+	transition: background-color 0.5s;
+}
+.scroll-btn:hover {
+	background-color: #32e7ff;
+}
+
+@media (max-width: 1400px) {
+	.floating-bg {
+		top: -120vw;
+	}
+	.section-1-heading {
+		font-size: 6rem;
+		top: 25vw;
+		width: 70rem;
+	}
+	.navbar-link {
+		font-size: 2rem;
+	}
+	.logo {
+		top: 75%;
+	}
+	.logo i {
+		font-size: 10rem;
+	}
+	.section-heading {
+		font-size: 8rem;
+		margin-bottom: 10rem;
+	}
+	.section-2 {
+		height: auto;
+	}
+	.customer-wraper {
+		flex-wrap: wrap;
+	}
+	.customer {
+		margin: 5rem 10rem;
+	}
+	.section-3 {
+		height: auto;
+	}
+	.team-wraper {
+		flex-wrap: wrap;
+	}
+	.team {
+		margin: 5rem 10rem;
+	}
+	.form-container {
+		height: 60%;
+	}
+	.form-img {
+		display: none;
+	}
+	.contact-form {
+		transform: translateY(0);
+	}
+	.contact-form:hover {
+		transform: translateY(-1);
+	}
+	.copyright {
+		margin: 5rem 0 4rem 0;
+	}
+}
+
+@media (max-width: 1150px) {
+	.floating-bg {
+		top: -110vw;
+	}
+	.section-1-heading {
+		font-size: 5rem;
+		top: 30vw;
+		width: 60rem;
+	}
+	.logo i {
+		font-size: 9rem;
+	}
+}
+
+@media (max-width: 950px) {
+	.floating-bg {
+		top: -100vw;
+	}
+	.section-1-heading {
+		top: 40vw;
+	}
+	.navbar {
+		justify-content: space-around;
+	}
+}
+
+@media (max-width: 750px) {
+	html {
+		font-size: 50%;
+	}
+	.floating-bg {
+		top: -90vw;
+	}
+	.section-1-heading {
+		top: 48vw;
+	}
+
+	.section-heading {
+		font-size: 5rem;
+	}
+}
+
+@media (max-width: 550px) {
+	html {
+		font-size: 45%;
+	}
+	.floating-bg {
+		top: -70vw;
+	}
+	.section-1-heading {
+		top: 65vw;
+		width: 42rem;
+		font-size: 3.5rem;
+	}
+
+	.section-heading {
+		font-size: 6rem;
+	}
+
+	.customer {
+		margin: 5rem 2rem;
+	}
+
+	.team {
+		margin: 5rem 2rem;
+	}
+	.form-container {
+		box-shadow: none;
+		background: transparent;
+	}
+	.section-4 {
+		height: auto;
+	}
+
+	.contact-form {
+		transition: box-shadow 0.5s;
+		box-shadow: 1rem 1rem 2rem #aaa;
+	}
+	.contact-form:hover {
+		box-shadow: 2rem 2rem 3rem #aaa;
+	}
+	.copyright {
+		font-size: 1.8rem;
+		margin: 5rem;
+		text-align: center;
+	}
+	.scroll-btn {
+		bottom: 2rem;
+		right: 2rem;
+	}
 }
