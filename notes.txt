@@ -1,0 +1,149 @@
+shopify k lia -> 
+
+store url 
+api key
+api password
+
+
+Woo Commmerse k lia ->
+WE need to create rest api keys 
+
+ store url
+ consumer key
+ consumer password
+
+ Bog commerse k lia 
+
+api account in big commerse storee
+
+
+ store #
+ access token
+
+ for  other simply create name for checkout champ
+set up domain 
+ they issue custom ssl certificate 
+ if there is no domain .... there may take time to issue ssl certificate 
+
+ after adding domaina nd sub domain 
+they generate c name records
+
+
+Ye page kis liye hai?
+
+Ye page tumhein batata hai ke tum kis type ka funnel banana chahti ho.
+
+Matlab:
+👉 Tumhara goal kya hai
+👉 Us goal ke liye kaunsa funnel structure use hoga
+
+🟩 1) Collect Emails
+(Left side)
+
+Is ka matlab:
+Tum sirf logon se email address lena chahti ho
+
+📌 Use case:
+
+Free guide
+
+Free checklist
+
+Free updates
+
+🧠 Is funnel me:
+
+1 landing page hota hai
+
+Email form hota hai
+
+Thank you page hota hai
+
+✅ Ye option beginners ke liye BEST hai
+👉 Tum seekh rahi ho, is liye yehi choose karna chahiye
+
+🟦 2) Sell Products
+(Center)
+
+Ye tab use hota hai jab tum koi cheez bechna chahti ho.
+
+Is ke andar bhi types hote hain:
+
+🔸 Sales Funnel
+
+Simple product ya service sell karni ho
+
+🔸 Product Launch
+
+New product launch
+
+Videos + sales page
+
+🔸 Membership
+
+Monthly fee
+
+Login / access system
+
+🔸 Shopify
+
+Shopify store ka checkout connect karna
+
+❌ Ye abhi tumhare liye nahi
+Kyun?
+
+Tum abhi sell nahi kar rahi
+
+Ye advanced level hai
+
+🟨 3) Host Webinar
+(Right side)
+
+Ye tab hota hai jab tum:
+
+Online class
+
+Training
+
+Workshop
+
+Is ke types:
+
+🔸 Live Webinar
+
+Live session
+
+🔸 Webinar Replay
+
+Recorded session
+
+Lead generation ke liye
+
+❌ Ye bhi abhi tumhare liye nahi
+
+⭐ Tumhein abhi kya select karna chahiye?
+✅ Collect Emails
+
+Kyun?
+
+Tum learning phase me ho
+
+Ye funnel basic + powerful hai
+
+Baad me yehi base ban jata hai sales aur webinar ke liye
+
+🧠 Simple yaad rakhne wali baat
+
+Seekhna → Collect Emails
+
+Bechna → Sell Products
+
+Class lena → Host Webinar
+
+Agar chaho to next step me main bata doon:
+👉 Collect Emails select karne ke baad kya screen aati hai
+👉 Template kaunsa choose karna hota hai
+
+
+
+Class lena → Host Webinar
